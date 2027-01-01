@@ -633,3 +633,7 @@ footer {
 @media (prefers-reduced-motion: reduce) {
   .lb-overlay, .lb-overlay img { transition: none; }
 }
+
+/* Dark-mode contrast */
+[data-theme="dark"] .filter-btn:not(.active),
+[data-theme="dark"] .nav-links a.active { color: #d8d2c8; border-color: #6b665e; }
