@@ -12,10 +12,10 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://yo-shiun0203.github.io/portfolio/assets/images/soft-robotic-tongue-1.jpg" />
   <title>Soft Robotic Tongue for Speech · Yo-Shiun Cheng</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👽</text></svg>" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23435c43'/%3E%3Cpath d='M5 23 11 9h10l6 14zM11 9l5 14 5-14' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap" rel="stylesheet" />
   <script>
     (function () {
       try {
@@ -25,77 +25,63 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/app.css" />
+  <script type="module" src="../js/glass.js"></script>
 </head>
 <body>
-  <nav class="navbar" id="navbar">
-    <div class="nav-inner container">
-      <a href="../index.html" class="brand">Yo-Shiun Cheng</a>
-      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
-        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-      </button>
+  <a class="skip" href="#content">Skip to content</a>
+  <nav class="bar" aria-label="Main">
+    <div class="wrap">
+      <div class="brand" data-glass="button"><a href="../index.html">Yo-Shiun Cheng</a></div>
+      <div class="up" data-glass="button"><a href="../index.html#projects">All projects</a></div>
+      <div data-glass="theme"></div>
     </div>
   </nav>
-  <main style="padding-top:var(--nav-height);">
-    <div class="container" style="padding-top:3rem;padding-bottom:6rem;">
-      <a href="../index.html#projects" class="project-back">← Back to Portfolio</a>
-      <div class="detail-bento">
-
-        <div class="detail-card span-2" style="background:var(--green-mid)">
-          <p class="section-label">CREATE Lab · EPFL · Sep 2025 – Jan 2026</p>
-          <h1>Soft Robotic Tongue for Speech</h1>
-          <p>Designed and built a physical speech robot featuring a soft robotic tongue to study how tongue deformation affects vowel production. The system integrates pneumatic and tendon-driven actuation, interchangeable silicone lips, a servo-actuated jaw, and a silicone vocal fold excitation source. Conducted controlled articulation experiments and acoustic analysis (Praat) to evaluate formant behavior, highlighting challenges in reproducing textbook vowel acoustics in physical vocal tract models.</p>
-        </div>
-
-        <div class="detail-card" style="background:var(--green-light)">
-          <h2>Quick Info</h2>
-          <p><strong>Duration:</strong> Sep 2025 – Jan 2026</p>
-          <p style="margin-top:0.4rem;"><strong>Organisation:</strong> CREATE Lab, EPFL</p>
-          <p style="margin-top:0.4rem;"><strong>Role:</strong> Semester Project Student</p>
-          <p style="margin-top:0.4rem;"><strong>GitHub:</strong> <a href="https://github.com/yo-shiun0203/Soft-Robotic-Tongue-For-Speech" target="_blank" style="color:inherit;text-decoration:underline">View Repository</a></p>
-        </div>
-
-        <div class="detail-card" style="background:var(--bg);border:1px solid rgba(0,0,0,0.06);padding:0;overflow:hidden;position:relative;min-height:200px;">
-          <img src="../assets/images/soft-robotic-tongue-1.jpg" alt="Soft robotic tongue assembly" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;" />
-        </div>
-
-        <div class="detail-card" style="background:var(--bg);border:1px solid rgba(0,0,0,0.06);padding:0;overflow:hidden;position:relative;min-height:200px;">
-          <img src="../assets/images/soft-robotic-tongue-2.jpg" alt="Acoustic analysis and vocal tract setup" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;" />
-        </div>
-
-        <div class="detail-card" style="background:var(--khaki)">
-          <h2>Key Results</h2>
-          <ul>
-            <li>Built a fully actuated vocal tract model with pneumatic + tendon drive</li>
-            <li>Integrated silicone vocal folds, interchangeable lips, servo jaw</li>
-            <li>Conducted acoustic analysis (Praat) measuring formant behavior</li>
-            <li>Documented challenges in reproducing textbook vowel acoustics physically</li>
-          </ul>
-        </div>
-
-        <div class="detail-card span-3" style="background:var(--rose)">
-          <h2>Challenges &amp; Solutions</h2>
-          <p>Reproducing human vowel acoustics mechanically is fundamentally difficult because the human vocal tract's geometry is shaped by continuous, fine-grained muscle control. The main challenge was achieving sufficient tongue deformation range while maintaining pneumatic seal integrity. This was addressed by iterating on silicone compound ratios and wall thicknesses. Acoustic output consistently differed from textbook vowel formants, which itself became a documented research finding about the limits of current soft robotic vocal tract models.</p>
-        </div>
-
-        <div class="detail-card span-3" style="background:var(--lavender)">
-          <h2>Skills Used</h2>
-          <div class="pill-row">
-            <span class="pill">Soft Robotics</span>
-            <span class="pill">Pneumatic Actuation</span>
-            <span class="pill">Tendon-driven Actuation</span>
-            <span class="pill">SolidWorks</span>
-            <span class="pill">Silicone Molding</span>
-            <span class="pill">Speech Science</span>
-            <span class="pill">Acoustic Analysis (Praat)</span>
-          </div>
-        </div>
-
+  <main class="project wrap" id="content">
+      <header style="--c:var(--green-mid);--c2:var(--rose);--c3:var(--khaki)">
+        <div class="side" aria-hidden="true"><i></i><i></i></div>
+        <h1>Soft Robotic Tongue for Speech</h1>
+        <p class="intro">Designed and built a physical speech robot featuring a soft robotic tongue to study how tongue deformation affects vowel production. The system integrates pneumatic and tendon-driven actuation, interchangeable silicone lips, a servo-actuated jaw, and a silicone vocal fold excitation source. Conducted controlled articulation experiments and acoustic analysis (Praat) to evaluate formant behavior, highlighting challenges in reproducing textbook vowel acoustics in physical vocal tract models.</p>
+        <div class="info" data-glass="card"><dl>
+          <div><dt>Duration</dt><dd>Sep 2025 – Jan 2026</dd></div>
+          <div><dt>Organisation</dt><dd>CREATE Lab, EPFL</dd></div>
+          <div><dt>Role</dt><dd>Semester Project Student</dd></div>
+          <div><dt>GitHub</dt><dd><a href="https://github.com/yo-shiun0203/Soft-Robotic-Tongue-For-Speech" target="_blank" class="text-link" rel="noopener">View Repository</a></dd></div>
+        </dl></div>
+      </header>
+      <div class="shots">
+        <button class="zoom cover black" type="button" style="grid-column:span 5;height:30rem"><img src="../assets/images/soft-robotic-tongue-1.jpg" alt="First-generation speech robot" /></button>
+        <button class="zoom cover black" type="button" style="grid-column:span 7;height:30rem"><img src="../assets/images/soft-robotic-tongue-2.jpg" alt="Side view of the soft tongue inside the jaw" /></button>
       </div>
-    </div>
+      <div class="blocks">
+        <section>
+          <h2>Results</h2>
+          <div class="body">
+            <ul>
+              <li>Built a fully actuated vocal tract model with pneumatic + tendon drive</li>
+              <li>Integrated silicone vocal folds, interchangeable lips, servo jaw</li>
+              <li>Conducted acoustic analysis (Praat) measuring formant behavior</li>
+              <li>Documented challenges in reproducing textbook vowel acoustics physically</li>
+            </ul>
+          </div>
+        </section>
+        <section>
+          <h2>Challenges and solutions</h2>
+          <div class="body">
+            <p>Reproducing human vowel acoustics mechanically is fundamentally difficult because the human vocal tract's geometry is shaped by continuous, fine-grained muscle control. The main challenge was achieving sufficient tongue deformation range while maintaining pneumatic seal integrity. This was addressed by iterating on silicone compound ratios and wall thicknesses. Acoustic output consistently differed from textbook vowel formants, which itself became a documented research finding about the limits of current soft robotic vocal tract models.</p>
+          </div>
+        </section>
+        <section>
+          <h2>Skills used</h2>
+          <div class="body">
+            <p>Soft Robotics, Pneumatic Actuation, Tendon-driven Actuation, SolidWorks, Silicone Molding, Speech Science, Acoustic Analysis (Praat)</p>
+          </div>
+        </section>
+      </div>
+      <nav class="next" aria-label="More projects">
+        <a class="work" href="../projects/thr-jacket.html" style="--c:var(--green-light);--light:#a3bcaf"><div class="pic whole"><img src="../assets/images/thr-jacket-1-tile.webp" alt="" loading="lazy" /></div><h3>THR Jacket — Auto Temp &amp; Humidity Regulation</h3><p>Previous project</p></a>
+        <a class="work" href="../projects/chassis-analysis.html" style="--c:var(--rose);--light:#c9b8b8"><div class="pic whole"><img src="../assets/images/chassis-analysis-1-tile.webp" alt="" loading="lazy" /></div><h3>Chassis Structural &amp; Vibration Analysis</h3><p>Next project</p></a>
+      </nav>
   </main>
-  <footer><p>© 2026 Yo-Shiun Cheng</p></footer>
-  <script src="../js/main.js"></script>
 </body>
 </html>

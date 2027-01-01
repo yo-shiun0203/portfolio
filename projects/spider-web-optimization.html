@@ -12,10 +12,10 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://yo-shiun0203.github.io/portfolio/assets/images/spider-web-optimization-1.png" />
   <title>Strength-to-Weight Ratio Optimization of Spider-web Structure · Yo-Shiun Cheng</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👽</text></svg>" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23435c43'/%3E%3Cpath d='M5 23 11 9h10l6 14zM11 9l5 14 5-14' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap" rel="stylesheet" />
   <script>
     (function () {
       try {
@@ -25,87 +25,74 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/app.css" />
+  <script type="module" src="../js/glass.js"></script>
 </head>
 <body>
-  <nav class="navbar" id="navbar">
-    <div class="nav-inner container">
-      <a href="../index.html" class="brand">Yo-Shiun Cheng</a>
-      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
-        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-      </button>
+  <a class="skip" href="#content">Skip to content</a>
+  <nav class="bar" aria-label="Main">
+    <div class="wrap">
+      <div class="brand" data-glass="button"><a href="../index.html">Yo-Shiun Cheng</a></div>
+      <div class="up" data-glass="button"><a href="../index.html#projects">All projects</a></div>
+      <div data-glass="theme"></div>
     </div>
   </nav>
-  <main style="padding-top:var(--nav-height);">
-    <div class="container" style="padding-top:3rem;padding-bottom:6rem;">
-      <a href="../index.html#projects" class="project-back">← Back to Portfolio</a>
-      <div class="detail-bento">
-
-        <div class="detail-card span-2" style="background:var(--green-mid)">
-          <p class="section-label">EPFL · Spring 2025 · ME-428</p>
-          <h1>Strength-to-Weight Ratio Optimization of Spider-web Structure</h1>
-          <p>Developed a data-driven workflow to maximize the strength-to-weight ratio of bioinspired spider-web geometries. Used Latin Hypercube Sampling to explore a discrete design space (radial/spiral thread counts and radii), automated SolidWorks CAD generation via Python, ran ANSYS FEA to evaluate each candidate, then applied Bayesian Optimization (Gaussian Process surrogate + Expected Improvement acquisition) to converge on the optimal design in 20 FEA iterations.</p>
-        </div>
-
-        <div class="detail-card" style="background:var(--green-light)">
-          <h2>Quick Info</h2>
-          <p><strong>Duration:</strong> Feb–Jun 2025</p>
-          <p style="margin-top:0.4rem;"><strong>Organisation:</strong> EPFL (ME-428)</p>
-          <p style="margin-top:0.4rem;"><strong>Supervisor:</strong> Prof. Josie Hughes</p>
-          <p style="margin-top:0.4rem;"><strong>Role:</strong> Group Project (with W. Apel &amp; T. Friberg)</p>
-          <p style="margin-top:0.4rem;"><strong>GitHub:</strong> <a href="https://github.com/yo-shiun0203/Data-Driven-Design-and-Fabrication-Methods-Final-Project" target="_blank" style="color:inherit;text-decoration:underline">View Repository</a></p>
-        </div>
-
-        <div class="detail-card" style="background:var(--bg);border:1px solid rgba(0,0,0,0.06);padding:0;overflow:hidden;position:relative;min-height:200px;">
-          <img src="../assets/images/spider-web-optimization-1.png" alt="Spider-web structure baseline geometry" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;" />
-        </div>
-
-        <div class="detail-card" style="background:var(--bg);border:1px solid rgba(0,0,0,0.06);padding:0;overflow:hidden;position:relative;min-height:200px;">
-          <img src="../assets/images/spider-web-optimization-2.png" alt="Optimized topology and Bayesian optimization convergence" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;" />
-        </div>
-
-        <div class="detail-card" style="background:var(--khaki)">
-          <h2>Key Results</h2>
-          <ul>
-            <li>Optimal design: 5 radial &amp; 5 spiral threads, radii 2.5 mm &amp; 0.5 mm</li>
-            <li>Best strength-to-weight ratio: <strong>13,225 N/kg</strong></li>
-            <li>Bayesian Optimization converged within 20 costly FEA evaluations</li>
-            <li>Each run searched for the load at the 42 MPa yield strength, to within ±0.1 MPa</li>
-          </ul>
-        </div>
-
-        <div class="detail-card span-3" style="background:var(--blue)">
-          <h2>My Contribution</h2>
-          <ul>
-            <li>Modeled the spider-web geometry and defined parameterized design variables (thread counts, radii)</li>
-            <li>Ran FEA simulations in ANSYS and evaluated performance metrics for each candidate design</li>
-            <li>Led the Bayesian Optimization loop and convergence testing, ensuring efficient exploration of the design space</li>
-          </ul>
-        </div>
-
-        <div class="detail-card span-3" style="background:var(--rose)">
-          <h2>Challenges &amp; Solutions</h2>
-          <p>Each fitness evaluation required a full FEA solve, making brute-force search infeasible across the design space. Bayesian Optimization addressed this by fitting a Gaussian Process surrogate to already-evaluated designs and using Expected Improvement to intelligently select the next experiment — balancing exploration of unseen regions with exploitation of promising ones. This reduced the required FEA calls from hundreds to just 20 to converge on the best design.</p>
-        </div>
-
-        <div class="detail-card span-3" style="background:var(--lavender)">
-          <h2>Skills Used</h2>
-          <div class="pill-row">
-            <span class="pill">ANSYS</span>
-            <span class="pill">MATLAB</span>
-            <span class="pill">SolidWorks</span>
-            <span class="pill">Python</span>
-            <span class="pill">FEA</span>
-            <span class="pill">Bayesian Optimization</span>
-            <span class="pill">Latin Hypercube Sampling</span>
-          </div>
-        </div>
-
+  <main class="project wrap" id="content">
+      <header style="--c:var(--green-mid);--c2:var(--rose);--c3:var(--khaki)">
+        <div class="side" aria-hidden="true"><i></i><i></i></div>
+        <h1>Strength-to-Weight Ratio Optimization of Spider-web Structure</h1>
+        <p class="intro">Developed a data-driven workflow to maximize the strength-to-weight ratio of bioinspired spider-web geometries. Used Latin Hypercube Sampling to explore a discrete design space (radial/spiral thread counts and radii), automated SolidWorks CAD generation via Python, ran ANSYS FEA to evaluate each candidate, then applied Bayesian Optimization (Gaussian Process surrogate + Expected Improvement acquisition) to converge on the optimal design in 20 FEA iterations.</p>
+        <div class="info" data-glass="card"><dl>
+          <div><dt>Duration</dt><dd>Spring 2025, Feb–Jun 2025</dd></div>
+          <div><dt>Organisation</dt><dd>EPFL (ME-428)</dd></div>
+          <div><dt>Supervisor</dt><dd>Prof. Josie Hughes</dd></div>
+          <div><dt>Role</dt><dd>Group Project (with W. Apel &amp; T. Friberg)</dd></div>
+          <div><dt>GitHub</dt><dd><a href="https://github.com/yo-shiun0203/Data-Driven-Design-and-Fabrication-Methods-Final-Project" target="_blank" class="text-link" rel="noopener">View Repository</a></dd></div>
+        </dl></div>
+      </header>
+      <div class="shots">
+        <button class="zoom cover" type="button" style="grid-column:span 7;height:24rem"><img src="../assets/images/spider-web-optimization-1.png" alt="Simulated stress in the web structure in ANSYS" /></button>
+        <button class="zoom" type="button" style="grid-column:span 5;height:24rem"><img src="../assets/images/spider-web-optimization-2.png" alt="Optimization workflow from design encoding to Bayesian optimization" /></button>
       </div>
-    </div>
+      <div class="blocks">
+        <section>
+          <h2>Results</h2>
+          <div class="body">
+            <ul>
+              <li>Optimal design: 5 radial &amp; 5 spiral threads, radii 2.5 mm &amp; 0.5 mm</li>
+              <li>Best strength-to-weight ratio: <strong>13,225 N/kg</strong></li>
+              <li>Bayesian Optimization converged within 20 costly FEA evaluations</li>
+              <li>Each run searched for the load at the 42 MPa yield strength, to within ±0.1 MPa</li>
+            </ul>
+          </div>
+        </section>
+        <section>
+          <h2>My contribution</h2>
+          <div class="body">
+            <ul>
+              <li>Modeled the spider-web geometry and defined parameterized design variables (thread counts, radii)</li>
+              <li>Ran FEA simulations in ANSYS and evaluated performance metrics for each candidate design</li>
+              <li>Led the Bayesian Optimization loop and convergence testing, ensuring efficient exploration of the design space</li>
+            </ul>
+          </div>
+        </section>
+        <section>
+          <h2>Challenges and solutions</h2>
+          <div class="body">
+            <p>Each fitness evaluation required a full FEA solve, making brute-force search infeasible across the design space. Bayesian Optimization addressed this by fitting a Gaussian Process surrogate to already-evaluated designs and using Expected Improvement to intelligently select the next experiment — balancing exploration of unseen regions with exploitation of promising ones. This reduced the required FEA calls from hundreds to just 20 to converge on the best design.</p>
+          </div>
+        </section>
+        <section>
+          <h2>Skills used</h2>
+          <div class="body">
+            <p>ANSYS, MATLAB, SolidWorks, Python, FEA, Bayesian Optimization, Latin Hypercube Sampling</p>
+          </div>
+        </section>
+      </div>
+      <nav class="next" aria-label="More projects">
+        <a class="work" href="../projects/chassis-analysis.html" style="--c:var(--rose);--light:#c9b8b8"><div class="pic whole"><img src="../assets/images/chassis-analysis-1-tile.webp" alt="" loading="lazy" /></div><h3>Chassis Structural &amp; Vibration Analysis</h3><p>Previous project</p></a>
+        <a class="work" href="../projects/cruise-controller.html" style="--c:var(--blue);--light:#a8b4c0"><div class="pic whole"><img src="../assets/images/cruise-controller-2-tile.webp" alt="" loading="lazy" /></div><h3>Cruise Controller for a Car on Highway</h3><p>Next project</p></a>
+      </nav>
   </main>
-  <footer><p>© 2026 Yo-Shiun Cheng</p></footer>
-  <script src="../js/main.js"></script>
 </body>
 </html>

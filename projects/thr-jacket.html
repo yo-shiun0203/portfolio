@@ -12,10 +12,10 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://yo-shiun0203.github.io/portfolio/assets/images/thr-jacket-1.jpg" />
   <title>THR Jacket — Temperature & Humidity Regulation · Yo-Shiun Cheng</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👽</text></svg>" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23435c43'/%3E%3Cpath d='M5 23 11 9h10l6 14zM11 9l5 14 5-14' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap" rel="stylesheet" />
   <script>
     (function () {
       try {
@@ -25,85 +25,73 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/app.css" />
+  <script type="module" src="../js/glass.js"></script>
 </head>
 <body>
-  <nav class="navbar" id="navbar">
-    <div class="nav-inner container">
-      <a href="../index.html" class="brand">Yo-Shiun Cheng</a>
-      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
-        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-      </button>
+  <a class="skip" href="#content">Skip to content</a>
+  <nav class="bar" aria-label="Main">
+    <div class="wrap">
+      <div class="brand" data-glass="button"><a href="../index.html">Yo-Shiun Cheng</a></div>
+      <div class="up" data-glass="button"><a href="../index.html#projects">All projects</a></div>
+      <div data-glass="theme"></div>
     </div>
   </nav>
-  <main style="padding-top:var(--nav-height);">
-    <div class="container" style="padding-top:3rem;padding-bottom:6rem;">
-      <a href="../index.html#projects" class="project-back">← Back to Portfolio</a>
-      <div class="detail-bento">
-
-        <div class="detail-card span-2" style="background:var(--green-light)">
-          <p class="section-label">EPFL · Sep 2025 – Dec 2025</p>
-          <h1>THR Jacket — Temperature &amp; Humidity Regulation</h1>
-          <p>Group project for EPFL course ME-410: Mechanical Product Design and Development (Prof. Jamie Paik). Designed and fabricated a ski jacket that automatically regulates interior temperature and humidity based on sensor readings. Four cable-driven flap openings are actuated by servo motors. Contribution: PI control loop design, circuit design, and 3D modeling.</p>
-        </div>
-
-        <div class="detail-card" style="background:var(--khaki)">
-          <h2>Quick Info</h2>
-          <p><strong>Duration:</strong> Sep–Dec 2025</p>
-          <p style="margin-top:0.4rem;"><strong>Organisation:</strong> EPFL (ME-410)</p>
-          <p style="margin-top:0.4rem;"><strong>Role:</strong> Controls &amp; Circuit Engineer</p>
-          <p style="margin-top:0.4rem;"><strong>GitHub:</strong> <a href="https://github.com/yo-shiun0203/Mechanical-Product-Design-and-Development-Group-Project" target="_blank" style="color:inherit;text-decoration:underline">View Repository</a></p>
-        </div>
-
-        <div class="detail-card" style="background:var(--bg);border:1px solid rgba(0,0,0,0.06);padding:0;overflow:hidden;position:relative;min-height:200px;">
-          <img src="../assets/images/thr-jacket-1.jpg" alt="THR jacket assembly and flap mechanism" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;display:block;" />
-        </div>
-
-        <div class="detail-card" style="background:var(--bg);border:1px solid rgba(0,0,0,0.06);padding:0;overflow:hidden;position:relative;min-height:200px;">
-          <img src="../assets/images/thr-jacket-2.jpg" alt="Control box with Arduino, servo motors, and power electronics" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;" />
-        </div>
-
-        <div class="detail-card" style="background:var(--green-mid)">
-          <h2>Key Results</h2>
-          <ul>
-            <li>Working prototype; cooling was clearer at the front of the jacket than at the back</li>
-            <li>Temperature moved toward the target within about 200 s during outdoor cycling tests (requirement: 5 minutes)</li>
-            <li>Four servo-driven cable flap system for ventilation control</li>
-            <li>Temperature and humidity sensor integration onto the ski jacket</li>
-          </ul>
-        </div>
-
-        <div class="detail-card span-3" style="background:var(--blue)">
-          <h2>My Contribution</h2>
-          <ul>
-            <li>Designed and implemented the PI control loop for temperature and humidity regulation</li>
-            <li>Designed the circuit (sensor wiring, servo power, I2C multiplexer)</li>
-            <li>Contributed to 3D modeling of mechanical components</li>
-          </ul>
-        </div>
-
-        <div class="detail-card span-3" style="background:var(--rose)">
-          <h2>Challenges &amp; Solutions</h2>
-          <p>The primary challenge was designing a cable-routing system that allowed sufficient flap travel without straining the jacket fabric. On the control side, each opening has its own PI controller, which reduces flap opening as the temperature nears the target. Cycling speeds gave too little airflow to cool the back as well as the front, and water resistance was not tested.</p>
-        </div>
-
-        <div class="detail-card span-3" style="background:var(--lavender)">
-          <h2>Skills Used</h2>
-          <div class="pill-row">
-            <span class="pill">PI Control</span>
-            <span class="pill">Arduino</span>
-            <span class="pill">Circuit Design</span>
-            <span class="pill">SolidWorks</span>
-            <span class="pill">3D Printing</span>
-            <span class="pill">Sensor Integration</span>
-          </div>
-        </div>
-
+  <main class="project wrap" id="content">
+      <header style="--c:var(--green-light);--c2:var(--lavender);--c3:var(--green-light)">
+        <div class="side" aria-hidden="true"><i></i><i></i></div>
+        <h1>THR Jacket: Temperature &amp; Humidity Regulation</h1>
+        <p class="intro">Group project for EPFL course ME-410: Mechanical Product Design and Development (Prof. Jamie Paik). Designed and fabricated a ski jacket that automatically regulates interior temperature and humidity based on sensor readings. Four cable-driven flap openings are actuated by servo motors. Contribution: PI control loop design, circuit design, and 3D modeling.</p>
+        <div class="info" data-glass="card"><dl>
+          <div><dt>Duration</dt><dd>Sep–Dec 2025</dd></div>
+          <div><dt>Organisation</dt><dd>EPFL (ME-410)</dd></div>
+          <div><dt>Role</dt><dd>Controls &amp; Circuit Engineer</dd></div>
+          <div><dt>GitHub</dt><dd><a href="https://github.com/yo-shiun0203/Mechanical-Product-Design-and-Development-Group-Project" target="_blank" class="text-link" rel="noopener">View Repository</a></dd></div>
+        </dl></div>
+      </header>
+      <div class="shots">
+        <button class="zoom" type="button" style="grid-column:span 8;height:30rem"><img src="../assets/images/thr-jacket-1.jpg" alt="THR jacket assembly and flap mechanism" /></button>
+        <button class="zoom cover" type="button" style="grid-column:span 4;height:30rem"><img src="../assets/images/thr-jacket-2.jpg" alt="Control box with Arduino, servo motors, and power electronics" /></button>
       </div>
-    </div>
+      <div class="blocks">
+        <section>
+          <h2>Results</h2>
+          <div class="body">
+            <ul>
+              <li>Working prototype; cooling was clearer at the front of the jacket than at the back</li>
+              <li>Temperature moved toward the target within about 200 s during outdoor cycling tests (requirement: 5 minutes)</li>
+              <li>Four servo-driven cable flap system for ventilation control</li>
+              <li>Temperature and humidity sensor integration onto the ski jacket</li>
+            </ul>
+          </div>
+        </section>
+        <section>
+          <h2>My contribution</h2>
+          <div class="body">
+            <ul>
+              <li>Designed and implemented the PI control loop for temperature and humidity regulation</li>
+              <li>Designed the circuit (sensor wiring, servo power, I2C multiplexer)</li>
+              <li>Contributed to 3D modeling of mechanical components</li>
+            </ul>
+          </div>
+        </section>
+        <section>
+          <h2>Challenges and solutions</h2>
+          <div class="body">
+            <p>The primary challenge was designing a cable-routing system that allowed sufficient flap travel without straining the jacket fabric. On the control side, each opening has its own PI controller, which reduces flap opening as the temperature nears the target. Cycling speeds gave too little airflow to cool the back as well as the front, and water resistance was not tested.</p>
+          </div>
+        </section>
+        <section>
+          <h2>Skills used</h2>
+          <div class="body">
+            <p>PI Control, Arduino, Circuit Design, SolidWorks, 3D Printing, Sensor Integration</p>
+          </div>
+        </section>
+      </div>
+      <nav class="next" aria-label="More projects">
+        <a class="work" href="../projects/forearm-crutches.html" style="--c:var(--lavender);--light:#bbb8c3"><div class="pic "><img src="../assets/images/forearm-crutches-1.jpg" alt="" loading="lazy" /></div><h3>Self-Supporting Forearm Crutches</h3><p>Previous project</p></a>
+        <a class="work" href="../projects/soft-robotic-tongue.html" style="--c:var(--green-mid);--light:#b5c4b1"><div class="pic dark"><img src="../assets/images/soft-robotic-tongue-2.jpg" alt="" loading="lazy" /></div><h3>Soft Robotic Tongue for Speech</h3><p>Next project</p></a>
+      </nav>
   </main>
-  <footer><p>© 2026 Yo-Shiun Cheng</p></footer>
-  <script src="../js/main.js"></script>
 </body>
 </html>

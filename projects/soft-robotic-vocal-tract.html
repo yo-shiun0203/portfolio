@@ -12,10 +12,10 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://yo-shiun0203.github.io/portfolio/assets/images/soft-robotic-vocal-tract-1.jpg" />
   <title>Soft Robotic Vocal Tract for Speech · Yo-Shiun Cheng</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👽</text></svg>" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23435c43'/%3E%3Cpath d='M5 23 11 9h10l6 14zM11 9l5 14 5-14' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap" rel="stylesheet" />
   <script>
     (function () {
       try {
@@ -25,86 +25,65 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/app.css" />
+  <script type="module" src="../js/glass.js"></script>
 </head>
 <body>
-  <nav class="navbar" id="navbar">
-    <div class="nav-inner container">
-      <a href="../index.html" class="brand">Yo-Shiun Cheng</a>
-      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
-        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-      </button>
+  <a class="skip" href="#content">Skip to content</a>
+  <nav class="bar" aria-label="Main">
+    <div class="wrap">
+      <div class="brand" data-glass="button"><a href="../index.html">Yo-Shiun Cheng</a></div>
+      <div class="up" data-glass="button"><a href="../index.html#projects">All projects</a></div>
+      <div data-glass="theme"></div>
     </div>
   </nav>
-  <main style="padding-top:var(--nav-height);">
-    <div class="container" style="padding-top:3rem;padding-bottom:6rem;">
-      <a href="../index.html#projects" class="project-back">← Back to Portfolio</a>
-      <div class="detail-bento">
-
-        <div class="detail-card span-2" style="background:var(--rose)">
-          <p class="section-label">CREATE Lab · EPFL · Feb 2026 – Jul 2026</p>
-          <h1>Soft Robotic Vocal Tract for Speech</h1>
-          <p>Second generation of a physical speech robot, built to study how tongue posture affects sound. It has a 7-DOF soft tongue driven by tendons and two air chambers, redesigned silicone vocal folds, a flexible pharynx, and a servo-driven jaw.</p>
-        </div>
-
-        <div class="detail-card" style="background:var(--green-light)">
-          <h2>Quick Info</h2>
-          <p><strong>Duration:</strong> Feb–Jul 2026</p>
-          <p style="margin-top:0.4rem;"><strong>Organisation:</strong> CREATE Lab, EPFL</p>
-          <p style="margin-top:0.4rem;"><strong>Role:</strong> Semester Project Student</p>
-          <p style="margin-top:0.4rem;"><strong>GitHub:</strong> <a href="https://github.com/yo-shiun0203/Soft-Robotic-Vocal-Tract-For-Speech" target="_blank" style="color:inherit;text-decoration:underline">View Repository</a></p>
-        </div>
-
-        <div class="detail-card" style="background:var(--bg);border:1px solid rgba(0,0,0,0.06);padding:0;overflow:hidden;position:relative;min-height:200px;">
-          <img src="../assets/images/soft-robotic-vocal-tract-1.jpg" alt="Second-generation speech robot" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#fff;display:block;" />
-        </div>
-
-        <div class="detail-card" style="background:var(--bg);border:1px solid rgba(0,0,0,0.06);padding:0;overflow:hidden;position:relative;min-height:200px;">
-          <img src="../assets/images/soft-robotic-vocal-tract-2.jpg" alt="Render of the 7-DOF soft tongue" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#fff;display:block;" />
-        </div>
-
-        <div class="detail-card" style="background:var(--khaki)">
-          <h2>Key Results</h2>
-          <ul>
-            <li>Phonation pressure cut from about 4 bar to <strong>below 1 bar</strong></li>
-            <li>Fundamental frequency lowered from about 320 Hz to 255 Hz</li>
-            <li>First formant (F1) varied by more than 150 Hz across nine tongue positions</li>
-            <li>Higher tongue positions generally gave lower F1, as speech theory predicts</li>
-          </ul>
-        </div>
-
-        <div class="detail-card span-2" style="background:var(--bg);border:1px solid rgba(0,0,0,0.06);padding:0;overflow:hidden;position:relative;min-height:270px;">
-          <img src="../assets/images/soft-robotic-vocal-tract-3.jpg" alt="Six tongue motions: protrusion, retraction, elevation, depression, and curling up and down" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;display:block;" />
-        </div>
-
-        <div class="detail-card" style="background:var(--bg);border:1px solid rgba(0,0,0,0.06);padding:0;overflow:hidden;position:relative;min-height:270px;">
-          <img src="../assets/images/soft-robotic-vocal-tract-4.jpg" alt="Syringe pressure system driven by stepper motors" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#fff;display:block;" />
-        </div>
-
-        <div class="detail-card span-3" style="background:var(--blue)">
-          <h2>Challenges &amp; Solutions</h2>
-          <p>The first generation leaked air, needed high pressure, and its tongue motions were hard to control separately. I redesigned the vocal folds, sealed the tongue in one silicone envelope, separated the curling motion from the air chambers, and replaced the pump and valves with syringes under PID control. Front–back tongue motion is still limited, its effect on the second formant is inconsistent, and the robot cannot yet produce a full range of recognizable vowels.</p>
-        </div>
-
-        <div class="detail-card span-3" style="background:var(--lavender)">
-          <h2>Skills Used</h2>
-          <div class="pill-row">
-            <span class="pill">Soft Robotics</span>
-            <span class="pill">Tendon-driven Actuation</span>
-            <span class="pill">Pneumatic Actuation</span>
-            <span class="pill">SolidWorks</span>
-            <span class="pill">Silicone Molding</span>
-            <span class="pill">Arduino</span>
-            <span class="pill">PID Control</span>
-            <span class="pill">Acoustic Analysis (Praat)</span>
-          </div>
-        </div>
-
+  <main class="project wrap" id="content">
+      <header style="--c:var(--rose);--c2:var(--khaki);--c3:var(--blue)">
+        <div class="side" aria-hidden="true"><i></i><i></i></div>
+        <h1>Soft Robotic Vocal Tract for Speech</h1>
+        <p class="intro">Second generation of a physical speech robot, built to study how tongue posture affects sound. It has a 7-DOF soft tongue driven by tendons and two air chambers, redesigned silicone vocal folds, a flexible pharynx, and a servo-driven jaw.</p>
+        <div class="info" data-glass="card"><dl>
+          <div><dt>Duration</dt><dd>Feb–Jul 2026</dd></div>
+          <div><dt>Organisation</dt><dd>CREATE Lab, EPFL</dd></div>
+          <div><dt>Role</dt><dd>Semester Project Student</dd></div>
+          <div><dt>GitHub</dt><dd><a href="https://github.com/yo-shiun0203/Soft-Robotic-Vocal-Tract-For-Speech" target="_blank" class="text-link" rel="noopener">View Repository</a></dd></div>
+        </dl></div>
+      </header>
+      <div class="shots">
+        <button class="zoom cover black" type="button" style="grid-column:span 7;height:34rem"><img src="../assets/images/soft-robotic-vocal-tract-1.jpg" alt="Second-generation speech robot" /></button>
+        <button class="zoom" type="button" style="grid-column:span 5;height:34rem"><img src="../assets/images/soft-robotic-vocal-tract-2.jpg" alt="Render of the 7-DOF soft tongue" /></button>
+        <button class="zoom" type="button" style="grid-column:span 8;height:26rem"><img src="../assets/images/soft-robotic-vocal-tract-3.jpg" alt="Six tongue motions: protrusion, retraction, elevation, depression, and curling up and down" /></button>
+        <button class="zoom cover black" type="button" style="grid-column:span 4;height:26rem"><img src="../assets/images/soft-robotic-vocal-tract-4.jpg" alt="Syringe pressure system driven by stepper motors" /></button>
       </div>
-    </div>
+      <div class="blocks">
+        <section>
+          <h2>Results</h2>
+          <div class="body">
+            <ul>
+              <li>Phonation pressure cut from about 4 bar to <strong>below 1 bar</strong></li>
+              <li>Fundamental frequency lowered from about 320 Hz to 255 Hz</li>
+              <li>First formant (F1) varied by more than 150 Hz across nine tongue positions</li>
+              <li>Higher tongue positions generally gave lower F1, as speech theory predicts</li>
+            </ul>
+          </div>
+        </section>
+        <section>
+          <h2>Challenges and solutions</h2>
+          <div class="body">
+            <p>The first generation leaked air, needed high pressure, and its tongue motions were hard to control separately. I redesigned the vocal folds, sealed the tongue in one silicone envelope, separated the curling motion from the air chambers, and replaced the pump and valves with syringes under PID control. Front–back tongue motion is still limited, its effect on the second formant is inconsistent, and the robot cannot yet produce a full range of recognizable vowels.</p>
+          </div>
+        </section>
+        <section>
+          <h2>Skills used</h2>
+          <div class="body">
+            <p>Soft Robotics, Tendon-driven Actuation, Pneumatic Actuation, SolidWorks, Silicone Molding, Arduino, PID Control, Acoustic Analysis (Praat)</p>
+          </div>
+        </section>
+      </div>
+      <nav class="next" aria-label="More projects">
+        <a class="work words" href="../projects/inverter-stress.html" style="--c:var(--khaki);--light:#d4c9b0"><h3>Stress Analysis on Traction Inverter</h3><p>Previous project</p></a>
+        <a class="work" href="../projects/forearm-crutches.html" style="--c:var(--lavender);--light:#bbb8c3"><div class="pic "><img src="../assets/images/forearm-crutches-1.jpg" alt="" loading="lazy" /></div><h3>Self-Supporting Forearm Crutches</h3><p>Next project</p></a>
+      </nav>
   </main>
-  <footer><p>© 2026 Yo-Shiun Cheng</p></footer>
-  <script src="../js/main.js"></script>
 </body>
 </html>
