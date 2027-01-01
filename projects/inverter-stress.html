@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="FEA stress and thermal analysis of a traction inverter housing for EV applications covering static, modal, and shock load cases — by Yo-Shiun Cheng." />
   <meta property="og:type" content="article" />
-  <meta property="og:url" content="https://Allen-wyson.github.io/portfolio/projects/inverter-stress.html" />
+  <meta property="og:url" content="https://yo-shiun0203.github.io/portfolio/projects/inverter-stress.html" />
   <meta property="og:title" content="Stress Analysis on Traction Inverter · Yo-Shiun Cheng" />
   <meta property="og:description" content="FEA stress and thermal analysis of a traction inverter housing for EV applications covering static, modal, and shock load cases." />
-  <meta property="og:image" content="https://Allen-wyson.github.io/portfolio/assets/images/inverter-stress-1.png" />
+  <meta property="og:image" content="https://yo-shiun0203.github.io/portfolio/assets/images/profile.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://Allen-wyson.github.io/portfolio/assets/images/inverter-stress-1.png" />
+  <meta name="twitter:image" content="https://yo-shiun0203.github.io/portfolio/assets/images/profile.jpg" />
   <title>Stress Analysis on Traction Inverter · Yo-Shiun Cheng</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👽</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -45,7 +45,7 @@
         <div class="detail-card span-2" style="background:var(--khaki)">
           <p class="section-label">Delta Electronics · Jul 2023 – Aug 2023</p>
           <h1>Stress Analysis on Traction Inverter</h1>
-          <p>Conducted structural analysis of a commercial-vehicle power inverter to evaluate how assembly and manufacturing tolerances affect mechanical stress when the inverter is mounted onto the housing. Built FEA models in Abaqus, assessed deformation risks under misalignment scenarios, and provided design recommendations to ensure a robust, tolerance-resistant mounting configuration.</p>
+          <p>Conducted structural analysis of a commercial-vehicle power inverter to evaluate how assembly and manufacturing tolerances affect mechanical stress when the inverter is mounted onto the housing. Built FEA models in Abaqus, assessed deformation risks under misalignment scenarios, and provided design recommendations for a mounting that tolerates misalignment.</p>
         </div>
 
         <div class="detail-card" style="background:var(--rose)">
@@ -55,27 +55,20 @@
           <p style="margin-top:0.4rem;"><strong>Role:</strong> CAE Engineer Intern</p>
         </div>
 
-        <div class="detail-card" style="background:var(--bg);border:1px solid rgba(0,0,0,0.06);padding:0;overflow:hidden;position:relative;min-height:200px;">
-          <img src="../assets/images/inverter-stress-1.png" alt="Inverter assembly and mounting" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;" />
-        </div>
 
-        <div class="detail-card" style="background:var(--bg);border:1px solid rgba(0,0,0,0.06);padding:0;overflow:hidden;position:relative;min-height:200px;">
-          <img src="../assets/images/inverter-stress-2.png" alt="Stress concentration under misalignment" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;" />
-        </div>
-
-        <div class="detail-card" style="background:var(--green-light)">
+        <div class="detail-card span-3" style="background:var(--green-light)">
           <h2>Key Results</h2>
           <ul>
-            <li>Quantified stress increase under 0.5 mm mounting misalignment</li>
-            <li>Identified two bolt locations as stress concentration sites</li>
-            <li>Recommended modification to provide a SF > 2</li>
-            <li>Results validated against physical teardown observations</li>
+            <li>Simulated bolting the inverter down with one misaligned mounting point</li>
+            <li>Found that the safety factor was too low when the misalignment was forced closed</li>
+            <li>Showed that limiting the misalignment, e.g. with shims, raises the safety factor to 2</li>
+            <li>All results are FEA predictions; they were not checked by physical tests</li>
           </ul>
         </div>
 
         <div class="detail-card span-3" style="background:var(--blue)">
           <h2>Challenges &amp; Solutions</h2>
-          <p>Conducted structural analysis of a commercial-vehicle power inverter to evaluate how assembly and manufacturing tolerances affect mechanical stress when mounted onto the housing. Built FEA models, assessed deformation risks under misalignment scenarios, and provided recommendations to ensure robust, tolerance-resistant design</p>
+          <p>The four mounting points should lie in one plane, but one was out of position. The question was whether bolting the inverter down anyway could damage its housing. I compared the forced-closed case with one where the misalignment was limited, and recommended the second.</p>
         </div>
 
         <div class="detail-card span-3" style="background:var(--lavender)">

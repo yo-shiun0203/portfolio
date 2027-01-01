@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Iterative best response strategy for a zero-sum two-player racing game using game theory and numerical optimization in Python — by Yo-Shiun Cheng." />
   <meta property="og:type" content="article" />
-  <meta property="og:url" content="https://Allen-wyson.github.io/portfolio/projects/racing-game.html" />
+  <meta property="og:url" content="https://yo-shiun0203.github.io/portfolio/projects/racing-game.html" />
   <meta property="og:title" content="Iterative Best Response of Zero-sum Racing Game · Yo-Shiun Cheng" />
   <meta property="og:description" content="Iterative best response strategy for a zero-sum two-player racing game using game theory and numerical optimization in Python." />
-  <meta property="og:image" content="https://Allen-wyson.github.io/portfolio/assets/images/profile.jpg" />
+  <meta property="og:image" content="https://yo-shiun0203.github.io/portfolio/assets/images/profile.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://Allen-wyson.github.io/portfolio/assets/images/profile.jpg" />
+  <meta name="twitter:image" content="https://yo-shiun0203.github.io/portfolio/assets/images/profile.jpg" />
   <title>Iterative Best Response of Zero-sum Racing Game · Yo-Shiun Cheng</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👽</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -45,7 +45,7 @@
         <div class="detail-card span-2" style="background:var(--khaki)">
           <p class="section-label">EPFL · Spring 2025 · ME-429</p>
           <h1>Iterative Best Response of Zero-sum Racing Game</h1>
-          <p>Modeled and simulated a head-to-head racing duel between two autonomous cars as a multi-stage zero-sum feedback game. At each time step, each car solves a quadratic program (cvxpy/OSQP) to anticipate and counter its opponent's move. The Iterative Best Response (IBR) algorithm alternates between the two players until saddle-point controls are reached. Vehicle kinematics follow a bicycle model in both Cartesian and Frenet coordinates, with collision avoidance enforced via elliptical safety constraints.</p>
+          <p>Modeled and simulated a head-to-head racing duel between two autonomous cars as a multi-stage zero-sum feedback game. At each time step, each car solves a quadratic program (cvxpy/OSQP) to anticipate and counter its opponent's move. The Iterative Best Response (IBR) algorithm alternates between the two players toward a saddle point. Vehicle kinematics follow a bicycle model in both Cartesian and Frenet coordinates, with collision avoidance enforced via elliptical safety constraints.</p>
         </div>
 
         <div class="detail-card" style="background:var(--blue)">
@@ -54,16 +54,16 @@
           <p style="margin-top:0.4rem;"><strong>Organisation:</strong> EPFL (ME-429)</p>
           <p style="margin-top:0.4rem;"><strong>Instructor:</strong> Dr. Maryam Kamgarpour</p>
           <p style="margin-top:0.4rem;"><strong>Role:</strong> Group Project (with Clément Suttor)</p>
-          <p style="margin-top:0.4rem;"><strong>GitHub:</strong> <a href="https://github.com/Allen-wyson/Multi-Agent-Decision-Making-and-Control-Final-Project" target="_blank" style="color:var(--green-dark)">View Repository</a></p>
+          <p style="margin-top:0.4rem;"><strong>GitHub:</strong> <a href="https://github.com/yo-shiun0203/Multi-Agent-Decision-Making-and-Control-Final-Project" target="_blank" style="color:inherit;text-decoration:underline">View Repository</a></p>
         </div>
 
         <div class="detail-card span-3" style="background:var(--green-mid)">
           <h2>Key Results</h2>
           <ul>
-            <li>Validated saddle-point behavior: both cars accelerate optimally on straight track</li>
+            <li>On a straight track, both cars behaved as expected and the algorithm approached a saddle point</li>
             <li>IBR convergence: relative cost gap |J₁ − J₂| ≈ 10% on average</li>
-            <li>Collision and track boundary constraints satisfied across all tested scenarios</li>
-            <li>Full pipeline implemented in Python with cvxpy/OSQP for real-time QP</li>
+            <li>Curved tracks did not give correct vehicle behavior and remain an open problem</li>
+            <li>Full simulation pipeline implemented in Python with cvxpy/OSQP</li>
           </ul>
         </div>
 
@@ -78,7 +78,7 @@
 
         <div class="detail-card span-3" style="background:var(--rose)">
           <h2>Challenges &amp; Solutions</h2>
-          <p>The main challenge was ensuring IBR converged to a saddle-point rather than cycling. Elliptical collision constraints introduced non-convexity, which was handled with slack-augmented QPs to maintain feasibility. Frenet-frame coordinate transforms were used to simplify track boundary constraints, decoupling longitudinal and lateral dynamics for cleaner QP formulation at each time step.</p>
+          <p>The main challenge was getting the solver to converge on curved tracks. We moved the QP from Cartesian to Frenet coordinates, adjusted the cost function, and relaxed constraints. The relaxed problem could be solved, but the resulting vehicle behavior was incorrect, so valid results are limited to the straight track. More robust constraint handling and better linearization are the next steps.</p>
         </div>
 
         <div class="detail-card span-3" style="background:var(--lavender)">

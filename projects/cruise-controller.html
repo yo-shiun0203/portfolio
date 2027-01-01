@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="PID cruise controller design and simulation for highway vehicle dynamics using MATLAB/Simulink with full-state feedback and reference tracking — by Yo-Shiun Cheng." />
   <meta property="og:type" content="article" />
-  <meta property="og:url" content="https://Allen-wyson.github.io/portfolio/projects/cruise-controller.html" />
+  <meta property="og:url" content="https://yo-shiun0203.github.io/portfolio/projects/cruise-controller.html" />
   <meta property="og:title" content="Cruise Controller for a Car on Highway · Yo-Shiun Cheng" />
   <meta property="og:description" content="PID cruise controller design and simulation for highway vehicle dynamics using MATLAB/Simulink with full-state feedback and reference tracking." />
-  <meta property="og:image" content="https://Allen-wyson.github.io/portfolio/assets/images/cruise-controller-1.jpg" />
+  <meta property="og:image" content="https://yo-shiun0203.github.io/portfolio/assets/images/cruise-controller-1.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://Allen-wyson.github.io/portfolio/assets/images/cruise-controller-1.jpg" />
+  <meta name="twitter:image" content="https://yo-shiun0203.github.io/portfolio/assets/images/cruise-controller-1.jpg" />
   <title>Cruise Controller for a Car on Highway · Yo-Shiun Cheng</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👽</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -45,7 +45,7 @@
         <div class="detail-card span-2" style="background:var(--blue)">
           <p class="section-label">EPFL · Fall 2024 · ME-425</p>
           <h1>Cruise Controller for a Car on Highway</h1>
-          <p>Implemented a full Model Predictive Control (MPC) framework for autonomous highway driving in MATLAB. The controller handles both lateral (lane-keeping) and longitudinal (velocity tracking) dynamics via analytically linearized subsystems. Advanced deliverables include offset-free tracking via disturbance estimation, tube-based MPC for safe car-following with guaranteed minimum gap, and Nonlinear MPC (NMPC) for overtaking maneuvers with ellipsoidal obstacle constraints.</p>
+          <p>Implemented and simulated a Model Predictive Control (MPC) framework for autonomous highway driving in MATLAB. The controller handles both lateral (lane-keeping) and longitudinal (velocity tracking) dynamics via analytically linearized subsystems. Advanced deliverables include offset-free tracking via disturbance estimation, tube-based MPC for safe car-following with a 6 m minimum gap, and Nonlinear MPC (NMPC) for overtaking maneuvers with ellipsoidal obstacle constraints.</p>
         </div>
 
         <div class="detail-card" style="background:var(--green-mid)">
@@ -54,7 +54,7 @@
           <p style="margin-top:0.4rem;"><strong>Organisation:</strong> EPFL (ME-425)</p>
           <p style="margin-top:0.4rem;"><strong>Instructor:</strong> Prof. Collin Jones</p>
           <p style="margin-top:0.4rem;"><strong>Role:</strong> Group Project (with Jiwon You)</p>
-          <p style="margin-top:0.4rem;"><strong>GitHub:</strong> <a href="https://github.com/Allen-wyson/Model-Predictive-Control-Final-Project" target="_blank" style="color:var(--green-dark)">View Repository</a></p>
+          <p style="margin-top:0.4rem;"><strong>GitHub:</strong> <a href="https://github.com/yo-shiun0203/Model-Predictive-Control-Final-Project" target="_blank" style="color:inherit;text-decoration:underline">View Repository</a></p>
         </div>
 
         <div class="detail-card" style="background:var(--bg);border:1px solid rgba(0,0,0,0.06);padding:0;overflow:hidden;position:relative;min-height:200px;">
@@ -68,9 +68,9 @@
         <div class="detail-card" style="background:var(--khaki)">
           <h2>Key Results</h2>
           <ul>
-            <li>Lane change completed in ≤ 3 s without overshoot</li>
-            <li>Speed settling from 80 → 120 km/h within 10 s</li>
-            <li>Tube-based MPC maintained safe following gap ≥ 8 m under uncertainty</li>
+            <li>Lane change settled within about 3 s in simulation</li>
+            <li>Linear and nonlinear MPC tracked lane and speed references in simulation</li>
+            <li>Tube-based MPC kept the following gap above the 6 m limit, settling near 8 m</li>
             <li>NMPC overtaking maneuver satisfied passenger-comfort constraints throughout</li>
           </ul>
         </div>

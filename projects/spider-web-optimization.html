@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Genetic algorithm optimization of spider-web geometry for maximum strength-to-weight ratio, coupled with FEA in MATLAB — by Yo-Shiun Cheng." />
   <meta property="og:type" content="article" />
-  <meta property="og:url" content="https://Allen-wyson.github.io/portfolio/projects/spider-web-optimization.html" />
+  <meta property="og:url" content="https://yo-shiun0203.github.io/portfolio/projects/spider-web-optimization.html" />
   <meta property="og:title" content="Strength-to-Weight Ratio Optimization of Spider-web Structure · Yo-Shiun Cheng" />
   <meta property="og:description" content="Genetic algorithm optimization of spider-web geometry for maximum strength-to-weight ratio, coupled with FEA in MATLAB." />
-  <meta property="og:image" content="https://Allen-wyson.github.io/portfolio/assets/images/spider-web-optimization-1.png" />
+  <meta property="og:image" content="https://yo-shiun0203.github.io/portfolio/assets/images/spider-web-optimization-1.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://Allen-wyson.github.io/portfolio/assets/images/spider-web-optimization-1.png" />
+  <meta name="twitter:image" content="https://yo-shiun0203.github.io/portfolio/assets/images/spider-web-optimization-1.png" />
   <title>Strength-to-Weight Ratio Optimization of Spider-web Structure · Yo-Shiun Cheng</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👽</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -54,7 +54,7 @@
           <p style="margin-top:0.4rem;"><strong>Organisation:</strong> EPFL (ME-428)</p>
           <p style="margin-top:0.4rem;"><strong>Supervisor:</strong> Prof. Josie Hughes</p>
           <p style="margin-top:0.4rem;"><strong>Role:</strong> Group Project (with W. Apel &amp; T. Friberg)</p>
-          <p style="margin-top:0.4rem;"><strong>GitHub:</strong> <a href="https://github.com/Allen-wyson/Data-Driven-Design-and-Fabrication-Methods-Final-Project" target="_blank" style="color:var(--green-dark)">View Repository</a></p>
+          <p style="margin-top:0.4rem;"><strong>GitHub:</strong> <a href="https://github.com/yo-shiun0203/Data-Driven-Design-and-Fabrication-Methods-Final-Project" target="_blank" style="color:inherit;text-decoration:underline">View Repository</a></p>
         </div>
 
         <div class="detail-card" style="background:var(--bg);border:1px solid rgba(0,0,0,0.06);padding:0;overflow:hidden;position:relative;min-height:200px;">
@@ -71,7 +71,7 @@
             <li>Optimal design: 5 radial &amp; 5 spiral threads, radii 2.5 mm &amp; 0.5 mm</li>
             <li>Best strength-to-weight ratio: <strong>13,225 N/kg</strong></li>
             <li>Bayesian Optimization converged within 20 costly FEA evaluations</li>
-            <li>Load capacity precision: ±0.1 MPa across optimization runs</li>
+            <li>Each run searched for the load at the 42 MPa yield strength, to within ±0.1 MPa</li>
           </ul>
         </div>
 
@@ -86,7 +86,7 @@
 
         <div class="detail-card span-3" style="background:var(--rose)">
           <h2>Challenges &amp; Solutions</h2>
-          <p>Each fitness evaluation required a full FEA solve, making brute-force search infeasible across the design space. Bayesian Optimization addressed this by fitting a Gaussian Process surrogate to already-evaluated designs and using Expected Improvement to intelligently select the next experiment — balancing exploration of unseen regions with exploitation of promising ones. This reduced the required FEA calls from hundreds to just 20 while still finding the global optimum.</p>
+          <p>Each fitness evaluation required a full FEA solve, making brute-force search infeasible across the design space. Bayesian Optimization addressed this by fitting a Gaussian Process surrogate to already-evaluated designs and using Expected Improvement to intelligently select the next experiment — balancing exploration of unseen regions with exploitation of promising ones. This reduced the required FEA calls from hundreds to just 20 to converge on the best design.</p>
         </div>
 
         <div class="detail-card span-3" style="background:var(--lavender)">
